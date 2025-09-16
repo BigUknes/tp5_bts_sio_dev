@@ -10,3 +10,13 @@ h1,h2 {
 color: rgb(0, 116, 77);
 
 }
+
+  iframe[name="menu"] {
+    width: 30%;
+    height: 800px;
+  }
+  
+  iframe[name="contenu"] {
+    width: 65%;
+    height: 800px;
+  }
